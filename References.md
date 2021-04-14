@@ -1,4 +1,5 @@
 - Pytorch
 - opencv
-- SSIM
-- CBAM
+- [SSIM](https://github.com/Po-Hsun-Su/pytorch-ssim)
+- [CBAM](https://arxiv.org/abs/1807.06521)
+- [MobileNetV2](https://github.com/d-li14/mobilenetv2.pytorch)

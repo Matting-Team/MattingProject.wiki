@@ -1,6 +1,16 @@
 # Overall Architecture of Our Service
 >본 서비스는 Client - Server Architecture를 통해 원격으로 Matting Service를 제공합니다. 덕분에 이용자는 하드웨어의 성능과 관계없이 이미지의 전경을 추출하고, 특별한 프로세스를 수행하는 것이 가능합니다.
 
-1. Application 측면
+## 1. Server Side
+>본 서비스는 Flask & Apache를 이용한 웹서버와 HTML, CSS를 이용한 웹 클라이언트로 구현되어 있습니다.
+* ## Flask
+>Flask는 Python을 통해 손쉽게 서버의 구축을 가능하게 만들어줍니다. Pytorch로 구현된 Matting Network는 본 Flask 서버 내부에 저장되어 있으며, 사용자가 작업 요청을 수행했을 때, 그에 알맞는 결과를 전송해주는 역할을 수행합니다. 
+* ## Apache
+>Apache는 웹서버의 공유를 위해 이용되는 프로그램으로, 구축이 쉽고 기능이 우수합니다.
 
-2. Whole Service 측면
+## 2. Client Side
+* ## Vue
+>Vue는 JSP 이미지 처리 라이브러리로, 다양한 기능을 제공합니다.
+
+* ## HTTP WebPage
+>모바일 환경도 지원

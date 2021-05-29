@@ -8,6 +8,7 @@
 * ## Apache
 >Apache는 웹서버의 공유를 위해 이용되는 프로그램으로, 구축이 쉽고 기능이 우수합니다.
 * ## Google Cloud Platform
+![Google Cloud](https://www.google.com/search?q=%EA%B5%AC%EA%B8%80+%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C&sxsrf=ALeKk02S_EjX8vdYWkxbCRRMP3hNnGulkA:1622263310825&tbm=isch&source=iu&ictx=1&fir=6o9x-mBOMmHIWM%252CFQS1ngy5D2qiSM%252C%252Fm%252F0105pbj4&vet=1&usg=AI4_-kS8QKdSA5SJcxKRNf_nSqO3w6J_qA&sa=X&ved=2ahUKEwi5tP7iie7wAhUYfd4KHYGvABMQ_B16BAgoEAE#imgrc=6o9x-mBOMmHIWM)
 > AWS 딥러닝 인스턴스가 유료화 된 상황에서 Google Cloud Platform은 좋은 대체제로 작용하였습니다.
 ## 2. Client Side
 * ## Vue

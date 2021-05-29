@@ -7,7 +7,8 @@
 >Flask는 Python을 통해 손쉽게 서버의 구축을 가능하게 만들어줍니다. Pytorch로 구현된 Matting Network는 본 Flask 서버 내부에 저장되어 있으며, 사용자가 작업 요청을 수행했을 때, 그에 알맞는 결과를 전송해주는 역할을 수행합니다. 
 * ## Apache
 >Apache는 웹서버의 공유를 위해 이용되는 프로그램으로, 구축이 쉽고 기능이 우수합니다.
-
+* ## Google Cloud Platform
+> AWS 딥러닝 인스턴스가 유료화 된 상황에서 Google Cloud Platform은 좋은 대체제로 작용하였습니다.
 ## 2. Client Side
 * ## Vue
 >Vue는 JSP 이미지 처리 라이브러리로, 다양한 기능을 제공합니다.

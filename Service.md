@@ -4,11 +4,16 @@
 ## 1. Server Side
 >본 서비스는 Flask & Apache를 이용한 웹서버와 HTML, CSS를 이용한 웹 클라이언트로 구현되어 있습니다.
 * ## Flask
+<img src="https://user-images.githubusercontent.com/30641096/120058243-897fc400-c084-11eb-96e5-1e03dc036017.png" width="500" height="300">
+
 >Flask는 Python을 통해 손쉽게 서버의 구축을 가능하게 만들어줍니다. Pytorch로 구현된 Matting Network는 본 Flask 서버 내부에 저장되어 있으며, 사용자가 작업 요청을 수행했을 때, 그에 알맞는 결과를 전송해주는 역할을 수행합니다. 
 * ## Apache
+<img src="https://user-images.githubusercontent.com/30641096/120058243-897fc400-c084-11eb-96e5-1e03dc036017.png" width="500" height="300">
+
 >Apache는 웹서버의 공유를 위해 이용되는 프로그램으로, 구축이 쉽고 기능이 우수합니다.
 * ## Google Cloud Platform
-![Google Cloud](https://www.google.com/search?q=%EA%B5%AC%EA%B8%80+%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C&sxsrf=ALeKk02S_EjX8vdYWkxbCRRMP3hNnGulkA:1622263310825&tbm=isch&source=iu&ictx=1&fir=6o9x-mBOMmHIWM%252CFQS1ngy5D2qiSM%252C%252Fm%252F0105pbj4&vet=1&usg=AI4_-kS8QKdSA5SJcxKRNf_nSqO3w6J_qA&sa=X&ved=2ahUKEwi5tP7iie7wAhUYfd4KHYGvABMQ_B16BAgoEAE#imgrc=6o9x-mBOMmHIWM)
+<img src="https://user-images.githubusercontent.com/30641096/120058188-2a21b400-c084-11eb-80d6-823b195be369.png" width="500" height="300">
+
 > AWS 딥러닝 인스턴스가 유료화 된 상황에서 Google Cloud Platform은 좋은 대체제로 작용하였습니다.
 ## 2. Client Side
 * ## Vue

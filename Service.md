@@ -4,7 +4,7 @@
 ## 1. Server Side
 >본 서비스는 Flask & Apache를 이용한 웹서버와 HTML, CSS를 이용한 웹 클라이언트로 구현되어 있습니다.
 * ## Flask
-<img src="https://user-images.githubusercontent.com/30641096/120058243-897fc400-c084-11eb-96e5-1e03dc036017.png" width="500" height="300">
+<img src="https://user-images.githubusercontent.com/30641096/120058279-be8c1680-c084-11eb-9248-fbe24d09dd0f.png" width="500" height="200">
 
 >Flask는 Python을 통해 손쉽게 서버의 구축을 가능하게 만들어줍니다. Pytorch로 구현된 Matting Network는 본 Flask 서버 내부에 저장되어 있으며, 사용자가 작업 요청을 수행했을 때, 그에 알맞는 결과를 전송해주는 역할을 수행합니다. 
 * ## Apache

@@ -4,5 +4,5 @@ Matting Project
 
 1. Introduction [- URL](https://github.com/Matting-Team/MattingProject/wiki/Introduction)
 2. Implementation Detail [- URL](https://github.com/Matting-Team/MattingProject/wiki/Implementation-Detail)
-3. Output - URL
+3. Output [- URL](https://github.com/Matting-Team/MattingProject/wiki/Output)
 ***

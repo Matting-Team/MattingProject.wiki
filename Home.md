@@ -19,5 +19,10 @@ Matting Project
 
 3. Output [- URL](https://github.com/Matting-Team/MattingProject/wiki/Output)
 
+> 결과물들을 포함하는 페이지입니다.
+> ## Content.
+> 1. Output(Alpha map)
+> 2. Output(Composite with Background)
+> 3. Promotion Video
 
 ***

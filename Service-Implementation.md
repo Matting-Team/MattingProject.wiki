@@ -25,10 +25,6 @@
 > * 다양한 추가기능
 > * 구축이 간단함
 
-* ## Google Cloud Platform
-<img src="https://user-images.githubusercontent.com/30641096/120058188-2a21b400-c084-11eb-80d6-823b195be369.png" width="500" height="300">
-
-> AWS 딥러닝 인스턴스가 유료화 된 상황에서 Google Cloud Platform은 좋은 대체제로 작용하였습니다.
 ## 2. Client Side
 * ## Vue
 >Vue는 JSP 이미지 처리 라이브러리로, 다양한 기능을 제공합니다.

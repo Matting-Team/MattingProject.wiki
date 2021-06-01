@@ -1,5 +1,5 @@
 구현에 대한 정보
-1. [Our Service](https://github.com/Matting-Team/MattingProject/wiki/Service)
+1. [Our Service](https://github.com/Matting-Team/MattingProject/wiki/Service-Implementation)
 > 저희가 구현한 서비스에 대한 설명을 포함하고 있습니다.
 * Matting 기능을 제공하는 Website의 구현 과정, 내용
 * Website 디자인에 대한 설명

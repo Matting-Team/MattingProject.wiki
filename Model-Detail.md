@@ -3,19 +3,37 @@
 ### Model 1
 ![](https://user-images.githubusercontent.com/30641096/114727245-02e38180-9d79-11eb-83a9-0a2de985b98c.png)
 
-Main Idea --> Structural 정보를 보유하고 있는 Low Level Feature와 Semantic 정보를 포함하고 있는 High Level Feature를 결합하여 Image Matting을 수행
+>Main Idea: Image Matting is performed by combining Low Level Feature with Structural Information and High Level Feature with Semantic Information
+The huge task called Matting is divided into 3 sub-works.
 
-Matting이라는 거대한 Task를 3개의 Sub work로 분할한다.
+## * High-level branch
+> The purpose of the high-level branch is simple. Extracting high level features by passing the input to the encoder. Matting Task basically needs semantic information. In particular, in the case of Trimap-free Matting like this project, the degree is stronger. 
 
-## * Segment Net
-> Segment Net은 MobileNet의 중간 feature, 결과 feature를 추출해냅니다. 물리적으로는 Semantic 정보를 보유하고 있습니다.
-## * Feature Extract Net
-> Feature Extract Net은 Segment Net과 다른 Branch로써, 얕은 컨볼루션 레이어를 갖고 있습니다. 물리적으로는 Structural 정보를 보유하고 있습니다.
-## * Fusion Net
+>High level Branch is using Encoder implemented with Pretrained DenseNet201 by loading up to depth 3.
+The reason for using the pre-trained weights is that it is determined that the classification network based on a huge dataset is specialized in capturing image features.
 
-> Encoder Based on DenseNet201
+## * Low level branch
+> Unlike the high level branch, the low level branch does not downsample the image. Thanks to this, the image can preserve the structural information as it is. Note that this low-level branch should not be too deep. If the low-level branch deepens, eventually the receptive field broadens and at the same time leads to loss of structure information.
+Also, the number of channels is inevitably limited. Since the height and width of the feature are huge, a load occurs in terms of memory.
 
-> Loss - L1 Loss, SSIM Loss, Cross-Entropy Loss
+## * Fusion block
+> The role of the fusion block is simple. It is to combine the resulting features of low-level and high-level features. No special module is used, and it can be seen as a general ConvBlock.
+
+## * Training Loss
+> Loss - L1 Loss, SSIM Loss
+> * L1 loss는 pixel wise loss로써 다양한 task, 논문을 가리지 않고 이용되는 loss입니다.
+> * SSIM Loss는 kernel window의 유사도를 비교하는 loss로써 다양한 loss와 함께 이용되어 뛰어난 성능을 보여주었습니다.
+
+## * Training Options
+> * Optimizer: Adam, learning rate 0.0001, betas 0.5, 0.999
+> * Epoch: 50 Epochs
+> * Augmentation: left, right 30 degree rotation, H, V flip
+
+### Model 2
+
+![Model2](https://user-images.githubusercontent.com/30641096/120850601-a2233900-c5b2-11eb-8aab-6139c2ec7d58.png)
+
+
 
 # Modules
 ## * CBAM

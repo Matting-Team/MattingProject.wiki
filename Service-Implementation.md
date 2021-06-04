@@ -2,10 +2,10 @@
 >This Project provides Matting Service remotely through Client-Server architecutre.
 Thanks to this, users can extract the foreground of an image and perform special processes regardless of hardware performance.
 
->### 본 페이지에서는 다음과 같은 내용들이 포함됩니다.
-> * 서비스의 구현에 대한 전체적인 설명
-> * 서버측 구현에 이용된 모듈, 기술, 이유에 대한 설명
-> * 클라이언트 측 구현에 이용된 모듈, 기술, 이유에 대한 설명
+>### This page includes the following:
+> * A full description of the implementation of the service
+> * A description of the modules, techniques, and reasons used in the server-side implementation.
+> * A description of the modules, techniques, and reasons used in the client-side implementation.
 
 ## 0. Service Overall
 > 위에서 설명드렸듯, 본 프로젝트는 Server-Client Architecture를 채택하고 있습니다.

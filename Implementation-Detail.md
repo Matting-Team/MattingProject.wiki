@@ -12,7 +12,3 @@
 > 1. Custom Encoder구조를 통해 Semantic 정보를 추출하고, Attention Module을 추가한 Matting.
 > 2. Pretrained MobileNetv2를 통해 Semantic 정보를 추출한 Matting.
 > 3. Pretrained MobileNetv2를 통해 Semantic 정보를 추출하고, Attention Module을 추가한 Matting.
-## 3. [Service Detail](https://github.com/Matting-Team/MattingProject/wiki/Service-Implementation)
-> 서비스, 모델 외부적인 추가 정보를 포함하고 있습니다.
-> 1. 이용한 Open Source, library에 대한 정보를 포함합니다.
-> 2. WebPage, Server 구현에 대한 내용이 포함됩니다.

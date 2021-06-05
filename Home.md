@@ -1,5 +1,8 @@
 Matting Project
-본 페이지는 Image Matting 졸업작품 프로젝트에 대하여 설명하는 Wiki Page입니다.
+
+This page is a Wiki Page that explains the Image Matting graduation project.
+
+Here's what's included:
 ***
 
 1. Introduction [- URL](https://github.com/Matting-Team/MattingProject/wiki/Introduction)

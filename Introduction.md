@@ -6,10 +6,12 @@
 ## Matting Project
 
 ## Motivation of Project
-> 이미지 처리 작업, Power point 작업을 수행하다보면 이미지의 배경을 없애고 싶은 상황이 발생합니다. 대표적으로는 다음 이미지와 같은 상황이 있을 것입니다.
+> There are situations when you want to remove the background of an image while performing image processing and power point operations. A typical situation would be something like the image below.
 
->
->
+![background](https://user-images.githubusercontent.com/30641096/120882411-b565f100-c612-11eb-8407-fa111e2c8ab7.png)
+
+> For a natural screen composition, it is necessary to remove the background and merge it with other backgrounds.
+> Cytool and Clip Studio also provide a tool called a magic wand for this purpose, but it does not provide a perfect view. They require additional post-processing in order for additional users to achieve satisfactory results.
 
 ## Service Introduction
 ![Main Page](https://user-images.githubusercontent.com/30641096/120853565-d7318a80-c5b6-11eb-8f64-21bf03ab8a4d.png)

@@ -5,7 +5,7 @@
 > Here's what's included:
 ***
 
-1. Introduction [- URL](https://github.com/Matting-Team/MattingProject/wiki/Introduction)
+## 1. Introduction [- URL](https://github.com/Matting-Team/MattingProject/wiki/Introduction)
 
 > This is an introduction to explain the overall overview and motivation of the service.
 > ## Content.
@@ -13,14 +13,14 @@
 > 2. Design
 > 3. Pros
 
-2. Implementation Detail [- URL](https://github.com/Matting-Team/MattingProject/wiki/Implementation-Detail)
+## 2. Implementation Detail [- URL](https://github.com/Matting-Team/MattingProject/wiki/Implementation-Detail)
 
 > A detailed description of the service implementation.
 > ## Content.
 > 1. Implementation Detail of Deep-learning Model
 > 2. Implementation Detail of Web site
 
-3. Output [- URL](https://github.com/Matting-Team/MattingProject/wiki/Output)
+## 3. Output [- URL](https://github.com/Matting-Team/MattingProject/wiki/Output)
 
 > This page contains the results.
 > ## Content.

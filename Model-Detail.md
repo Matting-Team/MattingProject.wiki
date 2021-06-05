@@ -33,7 +33,8 @@ Also, the number of channels is inevitably limited. Since the height and width o
 
 ![Model2](https://user-images.githubusercontent.com/30641096/120850601-a2233900-c5b2-11eb-8aab-6139c2ec7d58.png)
 
-
+### Discriminator
+![Discriminator](https://user-images.githubusercontent.com/30641096/120882163-cc0b4880-c610-11eb-85e7-e7f4facb2a70.png)
 
 # Modules
 ## * CBAM

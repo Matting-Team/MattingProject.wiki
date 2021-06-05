@@ -1,12 +1,11 @@
 서비스 방식과 딥러닝에 대한 간략한 설명
-PPT Base
 
-# Overall Service Model
-![GCloudService](https://user-images.githubusercontent.com/30641096/120058394-8933f880-c085-11eb-84aa-5a8f055daba0.png)
+## Service Introduction
+![Main Page](https://user-images.githubusercontent.com/30641096/120853565-d7318a80-c5b6-11eb-8f64-21bf03ab8a4d.png)
+> This is the main page of our project. You can choose between Alpha map prediction (Upload) and Composite. Composite can be continued after Alpha map Prediction.
 
-> 2021 1학기 졸업작품1, 현재의 format
-> 기존에는 AWS를 통한 서비스 배포를 생각했지만, AWS 딥러닝 인스턴스가 유료화 됨에 따라 Google Colud Service로 이를 대체하였습니다.
+## Overall Service Model
 
 ![](https://user-images.githubusercontent.com/30641096/120058349-22aeda80-c085-11eb-9fdf-86e6313110fe.png)
 
-> 2020 2학기 졸업작품2 당시의 format
+> This is the format at the time of graduation work 2 for the 2nd semester of 2020. However, as Amazon's deep learning instances became paid, they shifted to using commercial desktops as servers.

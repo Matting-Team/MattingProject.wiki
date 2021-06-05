@@ -1,5 +1,7 @@
 ## Matting Project
 
+![matt](https://user-images.githubusercontent.com/30641096/120879651-e7ba2300-c5ff-11eb-86ed-b9df92cceeea.png)
+
 > This page is a Wiki Page that explains the Image Matting graduation project.
 
 > Here's what's included:

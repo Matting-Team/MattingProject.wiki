@@ -21,8 +21,8 @@ Also, the number of channels is inevitably limited. Since the height and width o
 
 ## * Training Loss
 > Loss - L1 Loss, SSIM Loss
-> * L1 loss는 pixel wise loss로써 다양한 task, 논문을 가리지 않고 이용되는 loss입니다.
-> * SSIM Loss는 kernel window의 유사도를 비교하는 loss로써 다양한 loss와 함께 이용되어 뛰어난 성능을 보여주었습니다.
+> * L1 loss is a pixel wise loss that is used for various tasks and papers.
+> * SSIM Loss is a loss that compares the similarity of the kernel window, and it has been used with various losses to show excellent performance.
 
 ## * Training Options
 > * Optimizer: Adam, learning rate 0.0001, betas 0.5, 0.999

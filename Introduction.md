@@ -1,4 +1,4 @@
-서비스 방식과 딥러닝에 대한 간략한 설명
+We explain the purpose and motivation of the service and deliver overall information about the service model.
 
 ## Service Introduction
 ![Main Page](https://user-images.githubusercontent.com/30641096/120853565-d7318a80-c5b6-11eb-8f64-21bf03ab8a4d.png)

@@ -8,21 +8,21 @@ Thanks to this, users can extract the foreground of an image and perform special
 > * A description of the modules, techniques, and reasons used in the client-side implementation.
 
 ## 0. Service Overall
-> 위에서 설명드렸듯, 본 프로젝트는 Server-Client Architecture를 채택하고 있습니다.
-> Matting Task는 작지 않은 컴퓨팅 파워를 요구합니다. 하지만 서버-클라이언트 구조는 로컬 기기의 성능 한계를 해결해줌으로, 사용자가 사무용 노트북을 이용하여 ppt 자료를 만들거나 모바일 디바이스를 통해 이모지를 만드는 것을 가능하게 만들어줍니다.
+> As explained above, this project adopts Server-Client Architecture.
+> Matting Tasks require modest computing power. However, the server-client structure solves the performance limitations of local devices, making it possible for users to create ppt materials using office laptops or create emojis through mobile devices.
 
 ## 1. Server Side
->본 서비스는 Flask & Apache를 이용한 웹서버와 HTML, CSS를 이용한 웹 클라이언트로 구현되어 있습니다.
+> This service is implemented as a web server using Flask & Apache and a web client using HTML and CSS.
 * ## How Server Works
 
-> 사용자는 Flask에 접근하기 전 Apache 서버에 먼저 연결되게 됩니다. Apache는 웹서버로서 하나의 클라이언트의 요청을 해결하는데 최적화 된 Flask의 단점을 해소시켜 줍니다.
->하지만, Apache와 Flask를 단순하게 갖다 붙인다고 상호 의사소통이 진행되는 것은 아닙니다.
-> 그림에는 표현되지 않았지만, 의사소통을 위해서는 웹서버-파이썬 앱의 통신을 위해 만들어진 WSGI를 이용하는 것이 필요합니다.
+> Users will first connect to the Apache server before accessing Flask. As a web server, Apache solves the shortcomings of Flask, which is optimized to resolve a single client's request.
+> However, simply sticking Apache and Flask together doesn't make them communicate with each other.
+> It is not shown in the picture, but for communication, it is necessary to use WSGI, which is made for communication between the web server and the Python app.
 
 * ## Flask
 <img src="https://user-images.githubusercontent.com/30641096/120058279-be8c1680-c084-11eb-9248-fbe24d09dd0f.png" width="500" height="200">
 
-> What is Flask?: 파이썬을 통한 웹사이트, API 서버를 만드는데 특화된 Python Web Framework. Docker나 Kubenetes와 접목하여 이용되기도 한다. 해외 대형 사이트들도 Flask를 채택하고 있습니다.
+> What is Flask?: Python Web Framework specialized for creating websites and API servers through Python. It is also used in conjunction with Docker or Kubenetes. Large overseas sites are also adopting Flask.
 
 > Pros of Flask
 > * 입문이 쉽다.

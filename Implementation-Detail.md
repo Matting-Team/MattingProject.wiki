@@ -9,6 +9,5 @@
 > Contains a description of the deep learning model used to provide the service.
 > * Matting is performed through the synthesis of semantic features and structure features.
 > * A total of three models were designed.
-> 1. Custom Encoder구조를 통해 Semantic 정보를 추출하고, Attention Module을 추가한 Matting.
-> 2. Pretrained MobileNetv2를 통해 Semantic 정보를 추출한 Matting.
-> 3. Pretrained MobileNetv2를 통해 Semantic 정보를 추출하고, Attention Module을 추가한 Matting.
+> 1. Matting that extracts semantic information through Custom Encoder structure and adds Attention Module.
+> 2. Matting extracting semantic information through Pretrained MobileNetv2.

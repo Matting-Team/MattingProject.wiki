@@ -36,6 +36,7 @@ Also, the number of channels is inevitably limited. Since the height and width o
 ### Discriminator
 ![Discriminator](https://user-images.githubusercontent.com/30641096/120882163-cc0b4880-c610-11eb-85e7-e7f4facb2a70.png)
 
+
 # Modules
 ## * CWise
 > CWise는 채널 기준의 Attention을 제공합니다.

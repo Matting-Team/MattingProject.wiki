@@ -46,13 +46,25 @@ Thanks to this, users can extract the foreground of an image and perform special
 
 ## 2. Client Side
 * ## How the Client works
+![page](https://user-images.githubusercontent.com/30641096/121773840-ab676380-cbb9-11eb-917b-da278f3f2e0d.png)
 
-* ## Vue
-> Vue는 JSP 이미지 처리 라이브러리로, 다양한 기능을 제공합니다.
-> 본 프로젝트에서는 이미지를 다루는 만큼 원하는 영역을 Crop 하는 기능이 필요합니다.
-> Vue는 친숙한 Interface를 통해 기능을 제공해줍니다.
+* ## Crop(Image Process)
+![Vue Crop](https://user-images.githubusercontent.com/30641096/121773857-bcb07000-cbb9-11eb-99ce-44c17a61269c.png)
+
+> In this project, you need the ability to crop the desired area as much as you handle the image.
+> We used the Vue library to implement Crop. Vue is a JSP image processing library that provides a variety of features.
+> Vue provides convenient features through a familiar interface.
+
+> Crop에는 두가지 종류가 존재합니다.
+> * A method of cropping while enlarging and moving an image in a fixed shape
+> * A method of cropping while moving and enlarging a frame in a freeform shape
+
 
 * ## HTML WebPage
 > 저희는 클라이언트 구현을 위해 HTML을 이용하였습니다. 
-> 
 > 웹을 이용함으로 데스크톱, 모바일 디바이스를 모두 아우르는 서비스를 제공할 수 있게 되었습니다.
+
+> ### Web page
+
+>
+>

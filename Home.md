@@ -17,8 +17,7 @@ The above presentation video has been shortened due to time constraints and atta
 > This is an introduction to explain the overall overview and motivation of the service.
 > ## Content.
 > 1. Motivation
-> 2. Design
-> 3. Pros
+> 2. Characteristic
 
 ## 2. Implementation Detail [- URL](https://github.com/Matting-Team/MattingProject/wiki/Implementation-Detail)
 

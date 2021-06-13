@@ -5,7 +5,6 @@
 [![Matting](http://img.youtube.com/vi/9k5G_rDlFFs/0.jpg)](https://youtu.be/9k5G_rDlFFs?t=0s) 
 
 
-> Here's what's included:
 ***
 
 ## 1. Introduction [- URL](https://github.com/Matting-Team/MattingProject/wiki/Introduction)

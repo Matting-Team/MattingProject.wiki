@@ -1,9 +1,9 @@
 # All Images for you Project
 
-### Video
-![matt](https://user-images.githubusercontent.com/30641096/120879651-e7ba2300-c5ff-11eb-86ed-b9df92cceeea.png)
+## Youtube Video
+> Below is an image of our youtube link to the project. Click to watch.
+[![Matting](http://img.youtube.com/vi/9k5G_rDlFFs/0.jpg)](https://youtu.be/9k5G_rDlFFs?t=0s) 
 
-> This page is a Wiki Page that explains the Image Matting graduation project.
 
 > Here's what's included:
 ***

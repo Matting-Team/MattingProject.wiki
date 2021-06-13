@@ -20,3 +20,10 @@
 ## Service Introduction
 ![Main Page](https://user-images.githubusercontent.com/30641096/120853565-d7318a80-c5b6-11eb-8f64-21bf03ab8a4d.png)
 > This is the main page of our project. You can choose between Alpha map prediction (Upload) and Composite. Composite can be continued after Alpha map Prediction.
+
+> After that, if you select the Upload tab, you can upload an image that exists on the local device to the server. Uploading is done in the format shown in the image below.
+![Upload](https://user-images.githubusercontent.com/30641096/120853671-01834800-c5b7-11eb-8ef8-34d1f0a11c3e.png)
+
+> Users can download matted images from the download page. For details, please refer to the demonstration video on the Main Page.
+
+

@@ -5,7 +5,7 @@
 
 ## Matting Project
 
-## Motivation of Project
+### Motivation of Project
 > There are situations when you want to remove the background of an image while performing image processing and power point operations. A typical situation would be something like the image below.
 
 ![background](https://user-images.githubusercontent.com/30641096/121773709-950cd800-cbb8-11eb-8476-9184f6c429f0.png)
@@ -17,7 +17,7 @@
 
 ![mat image](https://user-images.githubusercontent.com/30641096/121773586-d51f8b00-cbb7-11eb-95b0-a272d2c682cf.png)
 
-## Service Introduction
+### Service Introduction
 ![Main Page](https://user-images.githubusercontent.com/30641096/120853565-d7318a80-c5b6-11eb-8f64-21bf03ab8a4d.png)
 > This is the main page of our project. You can choose between Alpha map prediction (Upload) and Composite. Composite can be continued after Alpha map Prediction.
 
@@ -26,4 +26,9 @@
 
 > Users can download matted images from the download page. For details, please refer to the demonstration video on the [Main Page](https://github.com/Matting-Team/MattingProject/wiki)
 
-
+### Characteristic
+![Page](https://user-images.githubusercontent.com/30641096/121773857-bcb07000-cbb9-11eb-99ce-44c17a61269c.png)
+> * Easy to Use! 사용자는 단순히 웹 사이트에 접속하여 Matting 서비스를 이용하기만 하면 됩니다!
+이미지의 편집도 직관적이며 메인 목적에서 벗어나는 부가기능이 존재하지 않아 이해가 쉽습니다.
+> * Good Performance! Matting Service shows excellent performance for various domains. You can check its performance on the [Output Page](https://github.com/Matting-Team/MattingProject/wiki/Output).
+> * Excellent accessibility! Users can access the service through the website from any device!

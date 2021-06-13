@@ -2,8 +2,13 @@
 
 ## Youtube Video
 > Below is an image of our youtube link to the project. Click to watch.
+
 [![Matting](http://img.youtube.com/vi/9k5G_rDlFFs/0.jpg)](https://youtu.be/9k5G_rDlFFs?t=0s) 
 
+> Below is an example video in action!
+The above presentation video has been shortened due to time constraints and attached.
+
+[![Matting](http://img.youtube.com/vi/pqRLPqn-sGg/0.jpg)](https://youtu.be/pqRLPqn-sGg?t=0s) 
 
 ***
 

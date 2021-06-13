@@ -11,6 +11,14 @@ Thanks to this, users can extract the foreground of an image and perform special
 > As explained above, this project adopts Server-Client Architecture.
 > Matting Tasks require modest computing power. However, the server-client structure solves the performance limitations of local devices, making it possible for users to create ppt materials using office laptops or create emojis through mobile devices.
 
+![Diagram](https://user-images.githubusercontent.com/30641096/121805047-5ba19e80-cc84-11eb-9585-4dcce7364b28.png)
+> The server diagram looks like this:
+> * When a client sends a request (Image, or message) to the server, the server sends a response in the appropriate html and image format.
+> * If you send a predict request, the server performs image matting and stores the result in Server Storage. And it sends the download html page as response.
+> * After that, when a download request comes, it sends the matted image to the client.
+> * When a user sends a composite request and a background image together as a request, the server performs the composite and saves the result in storage. Sends the download html page to the client.
+> * From the download page, the user can then send a request to download the results to Storage.
+
 ## 1. Server Side
 > This service is implemented as a web server using Flask & Apache and a web client using HTML and CSS.
 * ## How Server Works
@@ -65,8 +73,3 @@ Therefore, it is more effective to have a separate web server such as Apache or 
 * ## HTML WebPage
 > We used HTML for our client implementation. 
 > By using the web, we have been able to provide services that encompass both desktop and mobile devices.
-
-> ### Web page
-
->
->

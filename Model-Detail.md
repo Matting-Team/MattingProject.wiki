@@ -50,13 +50,21 @@ Also, the number of channels is inevitably limited. Since the height and width o
 # Modules
 ## * CWise(Channel wise Attention)
 
-* Channel Attention(from Conbolution Block Attention Module)
+* Channel Attention(from Convolution Block Attention Module)
+![CWise](https://user-images.githubusercontent.com/30641096/121804298-9bff1d80-cc80-11eb-90cb-c576973e4496.png)
 
+> CWise provides channel-based attention.
+> This erases all information about Spatial, makes operation dependent on Channels, and multiplies features that have passed Activation (typically, Sigmoid) with the input.
+> When channel wise attention is performed, the multiplied feature has a value between 0 and 1.
+> If you interpret this intuitively, you can see that important features will have a value of 1, and unimportant features will have a value close to 0.
+> Thanks to this, the network performs learning mainly on important channels.
 
-> CWise는 채널 기준의 Attention을 제공합니다.
-> 이는 Spatial에 대한 정보를 모두 지우고, Channel에 의존한 연산을 수행하게 하고, Activation(대표적으로 Sigmoid)을 통과한 feature를 입력과 곱해줍니다.
-> Channel wise attention을 수행하게 되면 곱해주는 feature는 0 ~ 1 사이의 값을 갖게 됩니다.
-> 이를 직관적으로 해석해보면, 중요한 feature는 1을, 중요하지 않은 feature는 0에 가까운 값을 갖게 될 것을 알 수 있습니다.
-> 덕분에 network는 중요한 channel 위주로 학습을 수행하게 됩니다.
+## * SWise(Spatial Attention)
+
+* Spatial Attention(from Convolution Block Attention Module)
+![Spatial Attention](https://user-images.githubusercontent.com/30641096/121804354-e2ed1300-cc80-11eb-95af-ef0dc3c951ad.png)
+
+> Spatial Attention, as opposed to Channel wise Attention, erases information about Channels by pooling and performs operations dependent on Spatial. In the same way as Channel wise Attention, the result of activation is multiplied by the input feature. Again, it is possible to infer the physical meaning of attention only to important spatial information.
+
 
 

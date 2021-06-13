@@ -33,10 +33,30 @@ Also, the number of channels is inevitably limited. Since the height and width o
 
 ![Model2](https://user-images.githubusercontent.com/30641096/120850601-a2233900-c5b2-11eb-8aab-6139c2ec7d58.png)
 
-### Discriminator
-![Discriminator](https://user-images.githubusercontent.com/30641096/120882163-cc0b4880-c610-11eb-85e7-e7f4facb2a70.png)
+> Because the basic structure is taken from Model 1 above, it has a similar physical meaning.
 
+## * Training Loss
+> Loss - L1 Loss, SSIM Loss
+> * L1 loss is a pixel wise loss that is used for various tasks and papers.
+> * SSIM Loss is a loss that compares the similarity of the kernel window, and it has been used with various losses to show excellent performance.
+
+## * Training Options
+> * Optimizer: Adam, learning rate 0.0001, betas 0.5, 0.999
+> * Epoch: 80 Epochs
+> * Augmentation: left, right 30 degree rotation, H, V flip
+
+> Most of them are identical except for the Epoch.
 
 # Modules
-## * CWise
+## * CWise(Channel wise Attention)
+
+* Channel Attention(from Conbolution Block Attention Module)
+
+
 > CWise는 채널 기준의 Attention을 제공합니다.
+> 이는 Spatial에 대한 정보를 모두 지우고, Channel에 의존한 연산을 수행하게 하고, Activation(대표적으로 Sigmoid)을 통과한 feature를 입력과 곱해줍니다.
+> Channel wise attention을 수행하게 되면 곱해주는 feature는 0 ~ 1 사이의 값을 갖게 됩니다.
+> 이를 직관적으로 해석해보면, 중요한 feature는 1을, 중요하지 않은 feature는 0에 가까운 값을 갖게 될 것을 알 수 있습니다.
+> 덕분에 network는 중요한 channel 위주로 학습을 수행하게 됩니다.
+
+

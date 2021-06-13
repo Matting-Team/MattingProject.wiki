@@ -6,6 +6,6 @@ The test environment is as follows.
 * GPU: Nvidia 3070
 
 1. Build a library environment in Requirements.txt
-2. repository Clone 수행.
+2. repository Clone.
 3. Execute ServerBody.py --> The required files are set according to the local path.
 4. (Based on localhost) Access to page 127.0.0.0:5000 (This is the address displayed when running.)

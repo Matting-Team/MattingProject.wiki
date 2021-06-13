@@ -24,6 +24,6 @@
 > After that, if you select the Upload tab, you can upload an image that exists on the local device to the server. Uploading is done in the format shown in the image below.
 ![Upload](https://user-images.githubusercontent.com/30641096/120853671-01834800-c5b7-11eb-8ef8-34d1f0a11c3e.png)
 
-> Users can download matted images from the download page. For details, please refer to the demonstration video on the Main Page.
+> Users can download matted images from the download page. For details, please refer to the demonstration video on the [Main Page](https://github.com/Matting-Team/MattingProject/wiki)
 
 
